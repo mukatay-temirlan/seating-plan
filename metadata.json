@@ -1,0 +1,6 @@
+{
+  "name": "Exam Seating Plan Generator",
+  "description": "App to divide students into exam classrooms with 3-column desk layouts, grade separation constraints, student lists, visual seating maps, and grade count summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
